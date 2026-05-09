@@ -1,0 +1,37 @@
+digraph Tree {
+node [shape=box, style="filled, rounded", color="black", fontname="helvetica"] ;
+edge [fontname="helvetica"] ;
+0 [label="CO2_ppm <= -0.452\ngini = 0.75\nsamples = 3718\nvalue = [1475.863, 1505.74, 1438.905, 1425.784]\nclass = Good", fillcolor="#fefffe"] ;
+1 [label="gini = 0.0\nsamples = 1556\nvalue = [0.0, 1505.74, 0.0, 0.0]\nclass = Good", fillcolor="#47e539"] ;
+0 -> 1 [labeldistance=2.5, labelangle=45, headlabel="True"] ;
+2 [label="CO_ppm <= -0.296\ngini = 0.667\nsamples = 2162\nvalue = [1475.863, 0.0, 1438.905, 1425.784]\nclass = Bad", fillcolor="#fffdfc"] ;
+0 -> 2 [labeldistance=2.5, labelangle=-45, headlabel="False"] ;
+3 [label="Temperature_C <= 0.428\ngini = 0.5\nsamples = 1052\nvalue = [1458.82, 0.0, 0.0, 1425.784]\nclass = Bad", fillcolor="#fefcfb"] ;
+2 -> 3 ;
+4 [label="SO2_ppb <= -0.356\ngini = 0.477\nsamples = 766\nvalue = [833.368, 0.0, 0.0, 1292.761]\nclass = Moderate", fillcolor="#f1b9f6"] ;
+3 -> 4 ;
+5 [label="(...)", fillcolor="#C0C0C0"] ;
+4 -> 5 ;
+58 [label="(...)", fillcolor="#C0C0C0"] ;
+4 -> 58 ;
+191 [label="CH4_ppm <= -0.421\ngini = 0.289\nsamples = 286\nvalue = [625.452, 0.0, 0.0, 133.023]\nclass = Bad", fillcolor="#eb9c63"] ;
+3 -> 191 ;
+192 [label="(...)", fillcolor="#C0C0C0"] ;
+191 -> 192 ;
+217 [label="(...)", fillcolor="#C0C0C0"] ;
+191 -> 217 ;
+242 [label="NO2_ppb <= -0.165\ngini = 0.023\nsamples = 1110\nvalue = [17.042, 0.0, 1438.905, 0.0]\nclass = Hazardous", fillcolor="#3b9ee5"] ;
+2 -> 242 ;
+243 [label="CO2_ppm <= 0.187\ngini = 0.363\nsamples = 42\nvalue = [13.634, 0.0, 43.578, 0.0]\nclass = Hazardous", fillcolor="#77bced"] ;
+242 -> 243 ;
+244 [label="(...)", fillcolor="#C0C0C0"] ;
+243 -> 244 ;
+249 [label="(...)", fillcolor="#C0C0C0"] ;
+243 -> 249 ;
+250 [label="CO_ppm <= -0.181\ngini = 0.005\nsamples = 1068\nvalue = [3.408, 0.0, 1395.327, 0.0]\nclass = Hazardous", fillcolor="#399de5"] ;
+242 -> 250 ;
+251 [label="(...)", fillcolor="#C0C0C0"] ;
+250 -> 251 ;
+256 [label="(...)", fillcolor="#C0C0C0"] ;
+250 -> 256 ;
+}
